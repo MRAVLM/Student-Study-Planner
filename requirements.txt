@@ -1,0 +1,2 @@
+# No external dependencies
+# Uses only Python standard library (json, os, datetime)
